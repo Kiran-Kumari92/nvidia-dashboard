@@ -24,4 +24,4 @@ Python, Streamlit, pandas, NumPy, SciPy, Plotly
 - `.streamlit/config.toml`: colour theme
 
 ## Live demo
-Add your streamlit.app link here
+(https://nvidia-dashboard.streamlit.app/)
